@@ -5,7 +5,7 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 body{
-    background-color: #898989;
+    background-color: #bababa;
 }
 
 .header{
@@ -39,6 +39,9 @@ body{
     align-items: center;
     padding: 0 2rem;
 }
+.navbar a:hover{
+    background: linear-gradient(rgb(207, 0, 0),rgb(103, 3, 2),rgb(103, 3, 2),rgb(207, 0, 0));
+}
 
 .titulo{
     width: 100%;
@@ -48,10 +51,12 @@ body{
     background-position: center;
     display: flex;
     align-items: center;
+    padding: 0 5%;
+    gap: 2rem;
 }
 .titulo img{
-    width: 300px;
-    filter: invert(1);
+    width: 70px;
+    
 }
 .titulo h1{
     color: #fff;
@@ -67,7 +72,10 @@ section{
     margin-right: auto;
     float: left;
     width: 74%;
-    border: 2px solid;
+    
+}
+section p{
+    text-align: justify;
 }
 aside{
     padding: 2%;
